@@ -1,0 +1,14 @@
+.simvision
+genus_xcelium
+logs/
+netlist/
+pratica5/
+reports/
+# resultados/
+tech/gsclib045/verilog/
+tech/gsclib045/timing/
+waves.shm
+xcelium.d
+waves_netlist.shm
+waves_rtl.shm
+relatorio_pratica_extra.pdf
