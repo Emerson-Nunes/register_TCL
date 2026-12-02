@@ -3,7 +3,7 @@
 Projeto da disciplina de **Arquitetura de FPGA/ASIC** (Exercício 5). Implementa um registrador parametrizado em SystemVerilog com *enable* e *reset* (síncrono ou assíncrono) e percorre o fluxo digital básico de ASIC:
 
 1. Simulação **RTL** (Cadence Xcelium)
-2. **Síntese lógica** (Cadence Genus) com a biblioteca de células **GPDK045 (gsclib045)**
+2. **Síntese lógica** (Cadence Genus) com a biblioteca de células **GPDK045 (gsclib045)** e **OSU180NM**
 3. Simulação **pós-síntese** da netlist, nos cantos de processo *slow* e *fast*
 
 ## Estrutura do repositório
